@@ -6,7 +6,7 @@
  
 Hi! I'm **Luisa Magaña** — a mathematician, programmer, industrial engineer, and lifelong learner who genuinely believes that mathematics and technology can improve people's lives.
  
-I hold a **B.S. in Mathematical Computing** (Universidad de Guanajuato / CIMAT, 2026) and a **B.S. in Industrial Engineering** focused on logistics and process optimization (UVEG, 2025). I spent the last year as a Research Assistant at [CIMAT](https://www.cimat.mx/) under an SNI Level III researcher, where I built an epidemiological surveillance system for chronic diseases across 46 municipalities in Guanajuato — delivered as both my thesis and a functional tool for health authorities. Before that, I reduced process losses by **36%** in a clinical lab and **15%** in food manufacturing, which taught me that good math has to land somewhere real.
+I hold a **B.S. in Mathematical Computing** (Universidad de Guanajuato / CIMAT, 2026) and a **B.S. in Industrial Engineering** focused on logistics and process optimization (UVEG, 2025). I spent the last year as a Research Assistant at [CIMAT](https://www.cimat.mx/) under an SNI Level III researcher, where I built an epidemiological surveillance system for chronic diseases across 46 municipalities in Guanajuato — delivered as both my thesis and a functional tool for health authorities. 
  
 What excites me most is the intersection between rigorous mathematics and real-world impact: optimization, metaheuristics, data science, scientific computing, and machine learning applied to problems that actually matter. My favorite question is always *"how can we do this better?"*
  
